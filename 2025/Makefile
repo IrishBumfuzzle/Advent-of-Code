@@ -26,4 +26,8 @@ day-07:
 	g++ day-07/p1.cpp -o day-07/p1.out
 	g++ day-07/p2.cpp -o day-07/p2.out
 
-all: day-01 day-02 day-03 day-04 day-05 day-06 day-07
+day-08:
+	g++ day-08/p1.cpp -o day-08/p1.out
+	g++ day-08/p2.cpp -o day-08/p2.out
+
+all: day-01 day-02 day-03 day-04 day-05 day-06 day-07 day-08
